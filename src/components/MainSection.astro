@@ -1,0 +1,20 @@
+---
+import { Icon } from "astro-icon/components";
+
+interface Props {
+  title: string;
+  viewAllLink?: string;
+}
+---
+
+<section class="space-y-flow-y">
+  <header class="flex justify-between items-center pb-flow-y">
+    <h2 class="text-lg font-bold">{Astro.props.title}</h2>
+    {Astro.props.viewAllLink && (
+      <a class="link" href={Astro.props.viewAllLink}>
+        View all <Icon name="ri:external-link-line" class="inline" />
+      </a>
+    )}
+  </header>
+  <slot />
+</section>

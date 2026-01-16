@@ -1,0 +1,22 @@
+---
+interface Props {
+  to: string;
+}
+
+const pathname = Astro.url.pathname.replace(import.meta.env.BASE_URL, "");
+const subpath = pathname.match(/[^\/]+/g);
+const isActive = (
+  Astro.props.to === pathname ||
+  Astro.props.to === "/" + (subpath?.[0] || "")
+);
+---
+
+<a
+  href={Astro.props.to}
+  class:list={[
+    "inline-block border-b-3 not-hover:border-transparent",
+    { "font-bold text-primary-100 border-primary-100!": isActive },
+  ]}
+>
+  <slot />
+</a>

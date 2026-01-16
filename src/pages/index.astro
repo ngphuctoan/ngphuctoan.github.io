@@ -1,11 +1,24 @@
 ---
-import Welcome from '../components/Welcome.astro';
-import Layout from '../layouts/Layout.astro';
+import { getCollection, type CollectionEntry } from "astro:content";
 
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+import BaseLayout from "../layouts/BaseLayout.astro";
+import MainSection from "../components/MainSection.astro";
+import BlogList from "../components/BlogList.astro";
+
+const latestPosts = (await getCollection("blog") as CollectionEntry<"blog">[])
+  .sort((a, b) => b.data.publicationDate.valueOf() - a.data.publicationDate.valueOf())
+  .slice(0, 5);
 ---
 
-<Layout>
-	<Welcome />
-</Layout>
+<BaseLayout title="Home">
+  <p class="prose prose-my-theme max-w-none">
+    I study Data Science and Machine Learning at Ton Duc Thang University.
+    I also enjoy Full-stack Development during free time.
+    <br /><br />
+    I made this site to write about things I have learned that is worth sharing!
+    Hope you find these posts helpful and enjoy your stay ^^
+  </p>
+  <MainSection title="Latest posts" viewAllLink="/blog">
+    <BlogList posts={latestPosts} />
+  </MainSection>
+</BaseLayout>

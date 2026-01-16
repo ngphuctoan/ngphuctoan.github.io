@@ -1,0 +1,20 @@
+---
+import { type CollectionEntry } from "astro:content";
+import dayjs from "dayjs";
+
+interface Props {
+  posts: CollectionEntry<"blog">[];
+}
+---
+
+<ul class="space-y-flow-y">
+  {Astro.props.posts.map((post) => (
+    <li class="flex max-sm:flex-col gap-x-flow-x">
+      <a class="link text-inherit" href="#">[{post.data.topic}]</a>
+      <a class="link sm:truncate" href={`/blog/${post.id}`}>{post.data.title}</a>
+      <time class="sm:ml-auto opacity-60">
+        {dayjs(post.data.publicationDate).format("DD MMM, YYYY")}
+      </time>
+    </li>
+  ))}
+</ul>

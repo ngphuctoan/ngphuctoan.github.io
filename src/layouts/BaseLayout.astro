@@ -1,0 +1,29 @@
+---
+import "../styles/global.css";
+import "@fontsource-variable/noto-sans";
+
+import SiteHeader from "../components/SiteHeader.astro";
+import SiteFooter from "../components/SiteFooter.astro";
+
+interface Props {
+  title: string;
+}
+---
+
+<!doctype html>
+<html lang="en" class="leading-7 text-on-base bg-base-100">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="generator" content={Astro.generator} />
+    <title>{Astro.props.title} | Phuc Toan</title>
+  </head>
+  <body class="max-w-page-w mx-auto">
+    <SiteHeader />
+    <main class="space-y-gutter-y mx-gutter-x">
+      <slot />
+    </main>
+    <SiteFooter />
+  </body>
+</html>

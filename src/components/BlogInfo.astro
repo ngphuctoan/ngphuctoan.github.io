@@ -1,0 +1,12 @@
+---
+import { Icon } from "astro-icon/components";
+
+interface Props {
+  icon: string;
+}
+---
+
+<li class="fancy-list inline-block *:mr-1">
+  <Icon name={Astro.props.icon} class="inline" />
+  <slot />
+</li>
