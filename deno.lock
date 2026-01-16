@@ -9,6 +9,8 @@
     "npm:astro-icon@^1.1.5": "1.1.5",
     "npm:astro@^5.16.9": "5.16.9_vite@6.4.1__picomatch@4.0.3_zod@3.25.76",
     "npm:dayjs@^1.11.19": "1.11.19",
+    "npm:mdast-util-to-string@4": "4.0.0",
+    "npm:reading-time@^1.5.0": "1.5.0",
     "npm:tailwindcss@^4.1.18": "4.1.18"
   },
   "npm": {
@@ -2541,6 +2543,9 @@
     "readdirp@4.1.2": {
       "integrity": "sha512-GDhwkLfywWL2s6vEjyhri+eXmfH6j1L7JE27WhqLeYzoh/A3DBaYGEj2H/HFZCn/kMfim73FXxEJTw06WtxQwg=="
     },
+    "reading-time@1.5.0": {
+      "integrity": "sha512-onYyVhBNr4CmAxFsKS7bz+uTLRakypIe4R+5A824vBSkQy/hB3fZepoVEf8OVAxzLvK+H/jm9TzpI3ETSm64Kg=="
+    },
     "recma-build-jsx@1.0.0": {
       "integrity": "sha512-8GtdyqaBcDfva+GUKDr3nev3VpKAhup1+RvkMvUxURHpW7QyIvk9F5wz7Vzo06CEMSilw6uArgRqhpiUcWp8ew==",
       "dependencies": [
@@ -3205,6 +3210,8 @@
         "npm:astro-icon@^1.1.5",
         "npm:astro@^5.16.9",
         "npm:dayjs@^1.11.19",
+        "npm:mdast-util-to-string@4",
+        "npm:reading-time@^1.5.0",
         "npm:tailwindcss@^4.1.18"
       ]
     }

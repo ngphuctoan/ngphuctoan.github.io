@@ -14,7 +14,7 @@ export const getStaticPaths = () => getCollection("blog").then((posts) =>
 ));
 
 const post = Astro.props;
-const { Content } = await render(post);
+const { Content, remarkPluginFrontmatter } = await render(post);
 ---
 
 <BaseLayout title={post.data.title}>
@@ -29,7 +29,7 @@ const { Content } = await render(post);
           {post.data.topic}
         </BlogInfo>
         <BlogInfo icon="ri:time-line">
-          Not yet!
+          {remarkPluginFrontmatter.minutesRead}
         </BlogInfo>
       </ul>
     </header>
