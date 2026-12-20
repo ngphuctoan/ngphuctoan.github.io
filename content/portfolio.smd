@@ -1,0 +1,56 @@
+---
+.title = "Nguyen Phuc Toan",
+.date = .date("1990-01-01T00:00:00"),
+.layout = "index.shtml",
+---
+
+# Introduction
+
+Final-year Computer Science student at Ton Duc Thang University. Former Machine Learning/Natural Language Procressing Engineering; nowadays I focus on Full-stack Engneering, but I am more proficient in Front-end Engneering. Current tech stack I use include Node.js, Express, SQLite for Back-end, and HTML, CSS, TypeScript, React for Front-end. I am currently looking for full-time or part-time Full-stack Engineer or Software Engineer internship.
+
+# Education
+
+> []($block.attrs('work'))
+> ## Bachelor of Computer Science
+>
+> _Ton Duc Thang University, Ho Chi Minh City, Vietnam, Sep 2023 - Now_
+>
+> - GPA: 8.19 of 10.0
+> - Courseworks: Web Programming with Node.js, Cloud Computing, Software Engineering
+
+# Experiences
+
+> []($block.attrs('work'))
+> ## Website Builder, Automation Engineer
+>
+> _KAINTECH Vietnam, Ho Chi Minh City, Vietnam, Jun 2026 - Aug 2026_
+>
+> _(https://kaintech.com.vn)_
+>
+> Deployed the company's website using Publii and GitHub Pages, with custom styles via CSS; automate adding SMC's 444 products to website catalog in 10 minutes using Java and Jsoup.
+
+> []($block.attrs('work'))
+> ## Machine Learning Engineer
+>
+> _CSSERT, Ho Chi Minh City, Vietnam, Sep 2025 - May 2026_
+>
+> _(https://github.com/CSSERT)_
+>
+> Developed [SPRINT](https://github.com/CSSERT/sprint) as a set of tools for forecasting Vietnamese stock prices. Tested with a wide range of models, including Transformers, and a custom version of PatchLSTM with Patching.
+
+# Projects
+
+> []($block.attrs('work'))
+> ## Mint Boutique
+>
+> _Full-stack Engineer (team of 3), Sep 2025 - Dec 2025_
+>
+> _(https://github.com/angelo3605/nodejs-finalterm)_
+>
+> Full-stack e-commerce storefront, supports VNPay payment, GHN shipping and address info, and admin dashboard, demo-tested with 10 users and 20 sample products, built with Express, MongoDB, and React.
+
+# Skills and Tools
+
+- Back-end: Node.js, Express, SQLite, Prisma, Drizzle
+- Front-end: HTML, CSS, TypeScript, React, Next.js, TailwindCSS, Bootstrap
+- General: Python, Java, Linux, Git, Docker
