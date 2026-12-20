@@ -1,0 +1,14 @@
+---
+.title = "Devlog - 2026",
+.date = .date("2026-01-01T00:00:00"),
+.layout = "devlog.shtml",
+---
+[]($section.id('about'))
+# About this Devlog
+
+## [Rewrite not in Rust!]($section.id("2026-12-20T15:30:00"))
+Just found out that [libcurl](https://curl.se) is also a C library so I decided _why not rewrite [Student News](https://github.com/ngphuctoan/StudentNews) from Java to C_ just for fun :b (I still like Java 25, by the way)
+
+It was pretty much a struggle in the beginning: using multiple libraries meant that each has its own way of memory management; error checking is much more verbose, and repetitive, the first draft I made contained a lot of the same if-else checks for cURL; build systems, first I tried [Zig](https://ziglang.org) as my build tool, but then I moved to CMake, still learning though, but I am getting there!
+
+But overall, I really like the simplicity of C and I just enjoy doing things the manual way! The project would probably be published in the following months, if I don't abandon it like so many other personal projects...
